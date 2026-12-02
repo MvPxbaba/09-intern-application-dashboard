@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Internship Application Portal">
+    <title>Internship Application Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Portal Header with Navigation -->
+    <header class="portal-header">
+        <div class="header-bar">
+            <h1 class="portal-title">Internship Application Portal</h1>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+            <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">&#9776;</label>
+            <nav class="portal-nav" aria-label="Dashboard sections">
+                <a href="#overview" class="nav-link">Overview</a>
+                <a href="#schedule" class="nav-link">Schedule</a>
+                <a href="#guidelines" class="nav-link">Guidelines</a>
+                <a href="#application-form" class="nav-link">Application Form</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="portal-main">
+        <noscript>
+            <p class="noscript-notice"><strong>Notice:</strong> JavaScript is disabled. This form works using standard HTML validation.</p>
+        </noscript>
+
+        <!-- Introductory Card with Progress Bar -->
+        <section class="intro-card">
+            <p>Please fill out this form to apply for the <b>Summer 2026</b> internship program.</p>
+            <div class="progress-wrap">
+                <label for="form-progress" class="field-label">Application Progress:</label>
+                <progress id="form-progress" class="progress-bar" value="45" max="100">45%</progress>
+            </div>
+        </section>
+
+        <!-- Dashboard Summary Cards -->
+        <section id="overview" class="stats-grid" aria-label="Program summary">
+            <article class="stat-card">
+                <span class="stat-label">Cohort</span>
+                <strong class="stat-value">Summer 2026</strong>
+            </article>
+            <article class="stat-card">
+                <span class="stat-label">Application Fee</span>
+                <strong class="stat-value">Waived</strong>
+            </article>
+            <article class="stat-card">
+                <span class="stat-label">Interview Window</span>
+                <strong class="stat-value">Jun 1 – Jun 30</strong>
+            </article>
+        </section>
+
+        <!-- Eligibility & Fee Updates -->
+        <section class="notice-card">
+            <h2>Requirements Notice</h2>
+            <p>
+                Minimum Education: <del>Graduated students only</del> <ins>Enrolled students can also apply</ins>.
+            </p>
+            <p>
+                <s>Application Fee: 500 PKR</s> <i>Fee is waived for this batch.</i>
+            </p>
+            <p>
+                <u>Note:</u> Enter accurate details matching your educational records.
+            </p>
+        </section>
+
+        <!-- Application Timeline Table -->
+        <section id="schedule" class="schedule-card">
+            <h2>Selection Timeline</h2>
+            <div class="table-wrap">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Stage</th>
+                            <th scope="col">Dates</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Online Application</td>
+                            <td>May 1 – May 25, 2026</td>
+                            <td>Open</td>
+                        </tr>
+                        <tr>
+                            <td>Technical Screening</td>
+                            <td>May 28 – May 31, 2026</td>
+                            <td>Upcoming</td>
+                        </tr>
+                        <tr>
+                            <td>On-Site Interviews</td>
+                            <td>Jun 1 – Jun 30, 2026</td>
+                            <td>Scheduled</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Multi-column Guidelines -->
+        <section id="guidelines" class="guidelines-card">
+            <h2 class="guidelines-title">Application Guidelines</h2>
+            <p>
+                Ensure your portfolio URL uses HTTPS and points to live projects or public repositories.
+                Keep your resume in PDF or Word format under a clear filename before uploading.
+            </p>
+            <p>
+                Double-check your contact email and phone number, as interview slot confirmations are sent
+                directly to your primary address. Enrolled students must carry a valid university ID on interview day.
+            </p>
+        </section>
+
+        <!-- Application Form Section -->
+        <form id="application-form" action="#" method="post" autocomplete="on" class="application-form">
+            <input type="hidden" name="application_code" value="APP-2026-INT">
+
+            <!-- Personal Details -->
+            <fieldset class="form-section">
+                <legend class="section-title"><strong>Applicant Details</strong></legend>
+
+                <div class="form-field">
+                    <label for="portal-id" class="field-label">Application Tracking ID:</label>
+                    <input type="text" id="portal-id" name="portal_id" class="form-input" value="REF-2026-OK" readonly>
+                </div>
+
+                <div class="form-field">
+                    <label for="full-name" class="field-label">Full Name:</label>
+                    <input type="text" id="full-name" name="full_name" class="form-input" placeholder="Enter your full name" minlength="3" maxlength="40" required autocomplete="name">
+                </div>
+
+                <div class="form-field">
+                    <label for="dob" class="field-label">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" class="form-input" min="1995-01-01" max="2008-12-31" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="gender" class="field-label">Gender:</label>
+                    <select id="gender" name="gender" class="form-select" required>
+                        <option value="">-- Select --</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- Contact Details -->
+            <fieldset class="form-section">
+                <legend class="section-title"><strong>Contact Details</strong></legend>
+
+                <div class="form-field">
+                    <label for="email" class="field-label">Email Address:</label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="name@example.com" required autocomplete="email">
+                </div>
+
+                <div class="form-field">
+                    <label for="phone" class="field-label">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="03001234567" required autocomplete="tel">
+                </div>
+
+                <div class="form-field">
+                    <label for="city" class="field-label">City:</label>
+                    <select id="city" name="city" class="form-select" required>
+                        <option value="">-- Select City --</option>
+                        <optgroup label="Available Cities">
+                            <option value="karachi">Karachi</option>
+                            <option value="lahore">Lahore</option>
+                            <option value="islamabad">Islamabad</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="address" class="field-label">Postal Address:</label>
+                    <textarea id="address" name="address" class="form-textarea" rows="3" cols="40" minlength="10" maxlength="120" placeholder="Street address and area..." required></textarea>
+                </div>
+            </fieldset>
+
+            <!-- Academics & Skills -->
+            <fieldset class="form-section">
+                <legend class="section-title"><strong>Academics &amp; Skills</strong></legend>
+
+                <p class="qualification-note">
+                    Qualification Level: 10<sup>th</sup> / 12<sup>th</sup> Grade (Course Code: CS<sub>101</sub>).
+                </p>
+
+                <div class="form-field">
+                    <label for="cgpa" class="field-label">Current CGPA (out of 4.0):</label>
+                    <input type="number" id="cgpa" name="cgpa" class="form-input" min="1.00" max="4.00" step="0.01" placeholder="3.50" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="skills" class="field-label">Primary Technical Skill:</label>
+                    <input type="text" id="skills" name="skills" class="form-input" list="skills-list" placeholder="Select or type skill" required>
+                    <datalist id="skills-list">
+                        <option value="HTML5">
+                        <option value="JavaScript">
+                        <option value="Python">
+                        <option value="SQL">
+                    </datalist>
+                </div>
+
+                <div class="form-field">
+                    <label for="skill-meter" class="field-label">Skill Level:</label>
+                    <meter id="skill-meter" class="skill-meter" value="75" min="1" max="100">75%</meter>
+                </div>
+
+                <div class="form-field">
+                    <label for="experience" class="field-label">Experience (Years):</label>
+                    <div class="range-wrap">
+                        <input type="range" id="experience" name="experience" class="form-range" min="0" max="10" step="1" value="2">
+                        <output name="exp_val" for="experience" class="range-output">2 Years</output>
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="referral" class="field-label">Referral Code:</label>
+                    <input type="text" id="referral" name="referral" class="form-input" value="Unavailable for this batch" disabled>
+                </div>
+            </fieldset>
+
+            <!-- Portfolio & Documents -->
+            <fieldset class="form-section">
+                <legend class="section-title"><strong>Portfolio &amp; Documents</strong></legend>
+
+                <div class="form-field">
+                    <label for="portfolio" class="field-label">Portfolio URL:</label>
+                    <input type="url" id="portfolio" name="portfolio" class="form-input" placeholder="https://example.com" pattern="https?://.*" required autocomplete="url">
+                </div>
+
+                <div class="form-field">
+                    <label for="documents" class="field-label">Upload Resume & Documents (PDF only):</label>
+                    <input type="file" id="documents" name="documents" class="form-file" accept=".pdf" multiple required>
+                </div>
+            </fieldset>
+
+            <!-- Interview Schedule & Venue -->
+            <fieldset class="form-section">
+                <legend class="section-title"><strong>Interview Availability &amp; Venue</strong></legend>
+
+                <div class="form-field">
+                    <label for="interview-time" class="field-label">Preferred Interview Date and Time:</label>
+                    <input type="datetime-local" id="interview-time" name="interview_slot" class="form-input" min="2026-06-01T09:00" max="2026-06-30T18:00" required>
+                </div>
+
+                <div class="form-field">
+                    <span class="field-label">Interview Venue Map (Click circle for building info):</span>
+                    <div class="map-scroll">
+                        <img src="office-map.png" alt="Office Map" class="venue-map" usemap="#officemap">
+                    </div>
+                    <map name="officemap">
+                        <area shape="circle" coords="465,55,45" href="#building-a" alt="Building A">
+                        <area shape="circle" coords="317,52,45" href="#building-b" alt="Building B">
+                        <area shape="circle" coords="193,160,45" href="#building-c" alt="Building C">
+                        <area shape="circle" coords="525,218,45" href="#building-h" alt="Building H">
+                    </map>
+                </div>
+            </fieldset>
+
+            <!-- Terms & Submission -->
+            <fieldset class="form-section">
+                <legend class="section-title"><strong>Submission &amp; Actions</strong></legend>
+
+                <!-- Terms & Conditions -->
+                <details class="terms-box">
+                    <summary><strong>Terms &amp; Conditions</strong></summary>
+                    <ul>
+                        <li>Applications submitted after the deadline will not be processed.</li>
+                        <li>All information must be accurate.</li>
+                        <li>Language support: <bdi>English</bdi> with <bdo dir="rtl">اردو</bdo> compatibility.</li>
+                    </ul>
+                </details>
+
+                <!-- Digital Signature Canvas -->
+                <div class="form-field">
+                    <span id="signature-label" class="field-label">Candidate Digital Signature:</span>
+                    <canvas id="signature-canvas" class="signature-pad" width="260" height="60" role="img" aria-labelledby="signature-label">Canvas is not supported by your browser.</canvas>
+                    <small class="field-hint">Drawing requires JavaScript.</small>
+                </div>
+
+                <div class="checkbox-field">
+                    <input type="checkbox" id="agree" name="agree" value="yes" required>
+                    <label for="agree" class="field-label">I agree to the terms and conditions.</label>
+                </div>
+
+                <!-- Form Actions -->
+                <div class="action-group">
+                    <input type="submit" name="action_submit" value="Submit Application" class="btn-primary">
+                    <input type="reset" value="Reset Form" class="btn-danger">
+                    <input type="button" name="action_draft" value="Save Draft" class="btn-secondary">
+                </div>
+
+                <div class="quick-submit-wrap">
+                    <input type="image" name="action_quick_submit" src="submit.png" alt="Quick Submit Application" class="btn-image-submit">
+                </div>
+            </fieldset>
+        </form>
+
+        <!-- Post-submit confirmation template -->
+        <template id="confirmation-template">
+            <p>Application submitted successfully.</p>
+        </template>
+    </main>
+
+    <footer class="portal-footer">
+        <p><small>&copy; 2026 Internship Portal</small></p>
+    </footer>
+</body>
+</html>
